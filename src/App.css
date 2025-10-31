@@ -1,0 +1,54 @@
+.app {
+  text-align: center;
+  background-color: #f4f9f4;
+  min-height: 100vh;
+  padding: 20px;
+  font-family: "Arial", sans-serif;
+}
+
+h1 {
+  color: #007e33;
+  margin-bottom: 50px;
+}
+
+p {
+  font-size: 18px;
+  margin: 8px 0;
+  margin-bottom: 20px;
+}
+
+select, button {
+  font-size: 18px;
+  padding: 10px;
+  margin: 10px;
+  border-radius: 10px;
+  border: 2px solid #007e33;
+  background-color: #fff;
+}
+
+button {
+  background-color: #007e33;
+  color: white;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #00994d;
+}
+
+.card {
+  background-color: #fff;
+  border: 2px solid #007e33;
+  border-radius: 15px;
+  width: 90%;
+  max-width: 400px;
+  margin: 20px auto;
+  padding: 15px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+  font-size: 18px;
+}
+
+.detected {
+  color: #333;
+  font-weight: bold;
+}

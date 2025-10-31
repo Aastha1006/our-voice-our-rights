@@ -1,0 +1,37 @@
+{
+  "Bhopal": {
+    "totalWorkers": "20,500",
+    "activeWorkers": "18,700",
+    "projects": "450",
+    "fundsAllocated": "₹28.2 Cr",
+    "fundsUsed": "₹22.5 Cr"
+  },
+  "Indore": {
+    "totalWorkers": "18,300",
+    "activeWorkers": "16,000",
+    "projects": "410",
+    "fundsAllocated": "₹26.3 Cr",
+    "fundsUsed": "₹5.9 Cr"
+  },
+  "Jabalpur": {
+    "totalWorkers": "15,600",
+    "activeWorkers": "13,800",
+    "projects": "320",
+    "fundsAllocated": "₹21.4 Cr",
+    "fundsUsed": "₹17.1 Cr"
+  },
+  "Gwalior": {
+    "totalWorkers": "14,900",
+    "activeWorkers": "12,700",
+    "projects": "290",
+    "fundsAllocated": "₹19.8 Cr",
+    "fundsUsed": "₹14.2 Cr"
+  },
+  "Rewa": {
+    "totalWorkers": "17,200",
+    "activeWorkers": "15,400",
+    "projects": "360",
+    "fundsAllocated": "₹23.6 Cr",
+    "fundsUsed": "₹19.3 Cr"
+  }
+}
